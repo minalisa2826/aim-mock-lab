@@ -1,7 +1,7 @@
 'use strict';
 
 window.AIMtoLUVConfig = {
-  siteUrl: 'https://minalisa2826.github.io/aim-mock-lab/',
+  siteUrl: 'https://aim-mock-lab.vercel.app/',
   gtmId: '',
   mode: 'solution',
   consentBanner: false,

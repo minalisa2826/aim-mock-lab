@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://minalisa2826.github.io/aim-mock-lab/sitemap.xml
+Sitemap: https://aim-mock-lab.vercel.app/sitemap.xml
