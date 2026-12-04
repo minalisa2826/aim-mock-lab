@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="shop.css">
 <script src="config.js"></script>
 <script defer src="shop.js"></script>
+<script defer src="routine-demo.js"></script>
 </head>
 <body>
 <div class="top">교육용 모의 스토어 · 실제 주문·결제 없음</div>
@@ -23,6 +24,15 @@
     <div class="hero-copy"><p class="eyebrow">AIMTOLUV BEAUTY</p><h1 id="hero-title">나를 돌보는<br>매일의 감각.</h1><p>머리부터 입술까지, 내 취향대로 고르는 뷰티 루틴.</p><button class="primary" data-nav="all">상품 둘러보기 →</button></div>
     <div class="stage" role="img" aria-label="세이지색 보틀, 크림색 단지, 장밋빛 튜브로 구성된 AIMtoLUV 가상 제품 이미지">
       <div class="pack" style="--pack:#7a896d;--pack-ink:#fff"><b>AIMtoLUV</b><small>HAIR WASH</small></div><div class="pack jar" style="--pack:#ddd0a6;--cap:#5a614f"><b>AIMtoLUV</b><small>BARRIER CREAM</small></div><div class="pack tube" style="--pack:#be827d;--cap:#382b2c"><b>AIMtoLUV</b><small>SOFT TINT</small></div>
+    </div>
+  </div></section>
+  <section class="routine" id="routine" aria-labelledby="routine-title"><div class="wrap routine-layout">
+    <div class="routine-intro"><p class="eyebrow">AI SERVICE EXPERIENCE</p><h2 id="routine-title">나에게 맞는<br>뷰티 루틴 찾기</h2><p>두 가지를 선택하면 어울리는 가상 상품을 소개해 드려요.</p><p class="routine-note">교육용 추천 시뮬레이션이에요. 선택한 조건에 따라 미리 정한 결과를 보여 주며 실제 AI를 호출하지 않아요.</p><button class="primary" id="routine-start" type="button">추천 체험 시작하기 →</button></div>
+    <div class="routine-card" id="routine-card" hidden>
+      <form id="routine-form"><fieldset><legend>1. 어떤 제품을 찾고 있나요?</legend><div class="routine-options"><label><input type="radio" name="category" value="hair" required> 헤어</label><label><input type="radio" name="category" value="skin"> 스킨</label><label><input type="radio" name="category" value="makeup"> 메이크업</label></div></fieldset>
+      <fieldset><legend>2. 어떤 느낌을 원하나요?</legend><div class="routine-options"><label><input type="radio" name="preference" value="light" required> 가볍고 산뜻하게</label><label><input type="radio" name="preference" value="soft"> 부드럽고 편안하게</label></div></fieldset>
+      <button class="primary" type="submit">추천 결과 보기</button></form>
+      <div id="routine-result" class="routine-result" aria-live="polite" hidden></div>
     </div>
   </div></section>
   <section class="wrap shop" id="shop" aria-labelledby="shop-title">
